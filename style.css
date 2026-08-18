@@ -1,0 +1,150 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: #07111f;
+    color: white;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: auto;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.shield {
+    font-size: 75px;
+    margin-bottom: 10px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 48px;
+}
+
+h2 {
+    margin: 10px 0;
+    color: #60a5fa;
+    font-size: 24px;
+}
+
+.description {
+    max-width: 650px;
+    margin: 20px auto;
+    color: #9aacbf;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.card {
+    max-width: 600px;
+    margin: 45px auto;
+    padding: 35px;
+    background: #102238;
+    border: 1px solid #29415e;
+    border-radius: 22px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+.status {
+    display: inline-block;
+    padding: 8px 15px;
+    border-radius: 20px;
+    background: #123c32;
+    color: #4ade80;
+    font-size: 13px;
+}
+
+.status span {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: #4ade80;
+    border-radius: 50%;
+    margin-right: 6px;
+}
+
+.card h3 {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #9aacbf;
+    line-height: 1.7;
+}
+
+#downloadBtn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 15px 30px;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+#downloadBtn:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+.features {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 35px;
+}
+
+.feature {
+    width: 30%;
+    padding: 25px;
+    background: #0d1d30;
+    border: 1px solid #1c344e;
+    border-radius: 16px;
+    font-size: 30px;
+}
+
+.feature h3 {
+    font-size: 17px;
+}
+
+.feature p {
+    color: #8296ad;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+footer {
+    margin-top: 60px;
+    color: #60758d;
+    font-size: 13px;
+}
+
+@media (max-width: 700px) {
+
+    h1 {
+        font-size: 35px;
+    }
+
+    h2 {
+        font-size: 19px;
+    }
+
+    .features {
+        flex-direction: column;
+    }
+
+    .feature {
+        width: 100%;
+    }
+}
